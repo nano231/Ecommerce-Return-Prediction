@@ -1,1 +1,29 @@
+# React
+node_modules/
+dist/
 
+# Python
+__pycache__/
+venv/
+.env
+*.pyc
+
+# Machine Learning
+*.pkl
+*.joblib
+
+# .NET
+bin/
+obj/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
