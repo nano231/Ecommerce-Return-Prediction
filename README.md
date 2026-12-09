@@ -1,4 +1,4 @@
-# E-commerce Return Prediction System
+# E-commerce Recommendation System
 
  1. Project Overview
 
@@ -35,9 +35,9 @@ The Python ML service loads the trained model and returns prediction results.
 
 - Samar ELAmeer: Frontend Development
 - Shahd Hussien: Frontend Development
-- Mohraeel John: Backend Development
+- Mohrael John: Backend Development
 - Nada Khalil: Data Analysis and Preparation
-- Mariem Seliem,Nada Khalil: Machine Learning Development
+- Mariem Seliem: Machine Learning Development
 - All: Integration Coordination and Documentation
 
  6. Project Status
