@@ -21,11 +21,11 @@ user-product interactions.
 - docs/: Project documentation
 
 ## Team
-- M1: Frontend
-- M2: Backend
-- M3: Data Analysis
-- M4: Machine Learning
-- M5: Integration Coordinator
+- Samar ElAmir: Frontend
+- Mohrael john: Backend
+- Nada Khalil: Data Analysis
+- Mariam Ahmed: Machine Learning
+- All: Integration Coordinator
 
 ## Setup
 Setup instructions will be added as each component
