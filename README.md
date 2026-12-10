@@ -1,45 +1,33 @@
-# E-commerce Recommendation System
 
- 1. Project Overview
+# Hybrid E-commerce Product Recommendation System
 
-This project aims to develop a machine learning system that predicts whether an e-commerce order is likely to be returned.
+Project Description
+A hybrid recommendation system that suggests relevant
+products to users based on product features and available
+user-product interactions.
 
-The system will allow users to enter order information and receive a prediction from a trained machine learning model.
+## Technology Stack
+- Frontend: React
+- Backend: C# / ASP.NET Core
+- Machine Learning: Python / Scikit-learn / FastAPI
+- Database: MySQL
+- Deployment: Docker
 
-2. Project Objectives
+## Project Structure
+- frontend/: React application
+- backend/: ASP.NET Core API
+- ml-service/: Python recommendation service
+- data/: Dataset documentation
+- docs/: Project documentation
 
-- Analyze historical e-commerce data.
-- Identify patterns associated with returned orders.
-- Train and evaluate machine learning classification models.
-- Provide predictions through a web application.
-- Store relevant order and prediction information in a MySQL database.
+## Team
+- M1: Frontend
+- M2: Backend
+- M3: Data Analysis
+- M4: Machine Learning
+- M5: Integration Coordinator
 
-3. Technologies
+## Setup
+Setup instructions will be added as each component
+becomes ready.
 
- Frontend : React 
-Backend : C# / ASP.NET Core Web API 
- Database :MySQL 
-Machine Learning : Python / Scikit-learn 
-ML API : Python / FastAPI 
- Containerization : Docker 
-
- 4. Project Architecture
-
-React communicates with the ASP.NET Core Web API.
-
-The ASP.NET Core backend communicates with MySQL and the Python ML service.
-
-The Python ML service loads the trained model and returns prediction results.
-
- 5. Team Responsibilities
-
-- Samar ELAmeer: Frontend Development
-- Shahd Hussien: Frontend Development
-- Mohrael John: Backend Development
-- Nada Khalil: Data Analysis and Preparation
-- Mariem Seliem: Machine Learning Development
-- All: Integration Coordination and Documentation
-
- 6. Project Status
-
-Day 1: Initial project setup and environment preparation.
