@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+**/bin/
+**/obj/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# User secrets and local settings
+**/appsettings.Development.json
+
+# Environment files
+.env
+.env.*
+
+# IDE files
+*.user
+*.suo
